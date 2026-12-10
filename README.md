@@ -1,6 +1,6 @@
-# 이나즈마 일레븐 2 NDS 한국어 패치 v1.0.8.1
+# 이나즈마 일레븐 2 NDS 한국어 패치 v1.0.8.2
 
-배포일 2026-12-05\
+배포일 2026-12-09\
 대상: イナズマイレブン2 ～脅威の侵略者～ 일본판 Rev 1 — 블리자드(BEBJ)·파이어(BEEJ), revision 1
 
 배포 ZIP에는 원본 ROM이나 패치 완료 ROM이 포함되지 않습니다. 정품에서 추출한 아래 해시와 일치하는 일본판 NDS ROM이 필요합니다. 블리자드와 파이어는 패치가 따로 있으니 가진 버전에 맞는 BPS를 쓰세요.
@@ -18,18 +18,18 @@
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| InazumaEleven2-Blizzard-KO-v1.0.8.1.nds | 268,435,456 | 32736006a7fc49dbc9ba61643e7f59597639f221bf16f1a61578eba5c4a66686 |
-| InazumaEleven2-Fire-KO-v1.0.8.1.nds | 268,435,456 | 8ce96236d0dfed391c89f3627782b625792adee0fa11faf18b3a6e95dc6195ad |
+| InazumaEleven2-Blizzard-KO-v1.0.8.2.nds | 268,435,456 | a3a6e8ec7910ea832dc2d19bc259f7ec1d16d4fe9a81e11d8fd9bca4f16ca3ee |
+| InazumaEleven2-Fire-KO-v1.0.8.2.nds | 268,435,456 | 9d86f775d9b2eca9af09f5abaadc5c0d6a919504ea67b9af18879ec701233634 |
 
-결과 SHA-1: 블리자드 `d1e34c0ee7eeb1f620e5b562b58692496728cf0b`, 파이어 `24af7de9a8bc43627a96d8a502b89d58cbb7538b`
+결과 SHA-1: 블리자드 `49c13bf0754700bea43b9b417007bd7919763066`, 파이어 `d12846c49ee182e43f4e7b36f7b6462161ef9016`
 
 ## 배포 파일
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| InazumaEleven2-KO-v1.0.8.1.zip | 21,588,052 | de76701ee4367e6eb9ce866f18c85d5888c5d91d12fae99a86d04a87bcf05e55 |
-| InazumaEleven2-Blizzard-KO-v1.0.8.1.bps | 20,716,162 | 2c5c5a12c6a6075e1270fd18cde103cd3f53523240addc4ee71951b6adaa1202 |
-| InazumaEleven2-Fire-KO-v1.0.8.1.bps | 20,749,940 | 0d0fd593560e099eb266983c30965cacd62c4f9cca865fb00396f2aa84fd1eaa |
+| InazumaEleven2-KO-v1.0.8.2.zip | 21,622,733 | 3ab6f42e096e7ec15baa2d7d5312d96e84cf93419a04caa8958654646a5520d8 |
+| InazumaEleven2-Blizzard-KO-v1.0.8.2.bps | 20,727,425 | 6952ba852cbc76d63add08acc5d10825aa5f727e322d2310f73bc8b376b99722 |
+| InazumaEleven2-Fire-KO-v1.0.8.2.bps | 20,761,203 | a0f23a17836bca750d6b906b0fe98215db1280aa19d79cb91b35da52dc7e5b8d |
 
 ZIP에는 두 버전의 BPS 패치, 적용 스크립트(apply_patch.py, bps.py), 설명서(README.txt), manifest.json, 사용한 글꼴 6종의 라이선스가 들어 있습니다. 내려받은 파일은 SHA256SUMS.txt로 확인할 수 있습니다.
 
